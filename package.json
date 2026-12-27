@@ -1,0 +1,10 @@
+{
+  "name": "postgresql-job-queue-vs-redis-bullmq-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "bullmq": "^5.0.0",
+    "pg": "^8.13.0"
+  }
+}
